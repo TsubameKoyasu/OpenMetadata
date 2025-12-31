@@ -81,13 +81,13 @@ Join [our Slack Community](https://slack.open-metadata.org/) to get in touch wit
 
 Or join the group at [https://groups.google.com/g/openmetadata-users](https://groups.google.com/g/openmetadata-users)
 
-We're here to help and make OpenMetadata even better!
+We're here to help and make OpenMetadata even better!🚀 
 
 ## Contributors
 
-We ❤️ all contributions, big and small! Check out our [CONTRIBUTING](./CONTRIBUTING.md) guide to get started and let us know how we can help.
+We ❤️❤️❤️ all contributions, big and small! Check out our [CONTRIBUTING](./CONTRIBUTING.md) guide to get started and let us know how we can help.
 
-Don't want to miss anything? Give the project a ⭐ 🚀 
+Don't want to miss anything? Give the project a ⭐ 🚀 🚀 🚀 
 
 A HUGE THANK YOU to all our supporters!
 
